@@ -1,0 +1,19 @@
+body {
+  background-color: #ffffff;
+  color: #ffffff;
+}
+
+.btn-primary {
+  background-color: #212529;
+  border-color: #212529;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #212529;
+  border-color: #212529;
+}
+
+.progress-bar {
+  background-color: #20b486;
+}
